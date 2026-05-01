@@ -8,8 +8,8 @@ Multilingual EU benefits helper. We help residents in 27 European countries draf
 
 We open-source the structural and translation work that powers Buronia, under the MIT License. Reuse it for any project — gov-tech, NGO tooling, migrant-help apps, civic tech, comparison engines.
 
-- **[eu-benefits-i18n](https://github.com/buronia/eu-benefits-i18n)** — multilingual translations for EU government benefit terminology. 27 countries, 27 languages, 106 benefits, 243 translation files. `pip install benefits-i18n`.
-- **[eu-benefits-schema](https://github.com/buronia/eu-benefits-schema)** — structural metadata: which benefits exist where, who administers each, average value, complexity, official URLs, plus schema.org JSON-LD reference templates.
+- **[eu-benefits-i18n](https://github.com/Buronia-com/eu-benefits-i18n)** — multilingual translations for EU government benefit terminology. 27 countries, 27 languages, 106 benefits, 243 translation files. `pip install benefits-i18n`.
+- **[eu-benefits-schema](https://github.com/Buronia-com/eu-benefits-schema)** — structural metadata: which benefits exist where, who administers each, average value, complexity, official URLs, plus schema.org JSON-LD reference templates.
 
 ## What we do
 
